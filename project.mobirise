@@ -1,0 +1,147 @@
+{
+  "settings": {
+    "name": "asterdecx",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/asterdex-favicon.jpg",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://asterdecx.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://asterdecx.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "hmxxtv5zvk",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "AsterDex - Home Official Website",
+        "meta_descr": "Aster DEX, A Decentralised Crypto Exchange Offering Perpetual Futures, Spot Trading, Multi-Chain Support, Privacy-Focused Features, and the ASTER token Ecosystem.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://www.asterdex.com/\"><img src=\"@PROJECT_PATH@/assets/images/asterdex-pic.png\" alt=\"AsterDex\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vEOaCU1nUx",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b><a href=\"https://www.asterdex.com/\" class=\"text-primary\">AsterDex </a>- Home Official Website</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://www.asterdex.com/\" class=\"text-primary\">Aster DEX</a>: The Future of Decentralised Trading and the Growing Role of ASTER</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><b>Introduction :&gt;<br></b>The cryptocurrency industry is constantly evolving, with decentralised finance (DeFi) becoming an increasingly important part of the global financial ecosystem. Among the emerging platforms attracting attention is <a href=\"https://www.asterdex.com/\" class=\"text-primary\">AsterDEX</a>, a decentralised cryptocurrency exchange designed to provide users with advanced trading tools, greater flexibility, and access to digital asset markets.\n<br>\n<br>Aster aims to combine the advantages of decentralised finance with the performance and functionality traditionally associated with centralised exchanges. By offering perpetual futures, spot trading, multiple trading modes, and yield-related products, the platform seeks to create a comprehensive trading environment for both experienced traders and newcomers.\n<br>Its native cryptocurrency, ASTER, also plays an important role in the platform's ecosystem, supporting its broader token economy and long-term development.\n<br>\n<br><b>What Is Aster DEX?\n<br></b><a href=\"https://www.asterdex.com/\" class=\"text-primary\">AsterDEX </a>is a decentralised exchange specialising in perpetual futures and spot cryptocurrency trading. The project emerged from the merger of Astherus and APX Finance in late 2024, combining yield-focused DeFi technology with an established perpetual trading infrastructure.\n<br>\n<br>The platform was developed around an important objective: making decentralised trading more accessible, efficient, and competitive.\n<br>Unlike traditional centralised exchanges, decentralised exchanges allow users to interact with blockchain-based financial infrastructure rather than relying entirely on a centralised intermediary.\n<br>\n<br>Aster also aims to improve the trading experience through multiple blockchain integrations, flexible collateral options, and tools designed for different levels of trading experience.\n<br>\n<br><b>Key Features of Aster DEX\n<br>1. Perpetual Futures Trading :&gt;<br></b>One of Aster's main attractions is its perpetual futures trading functionality.\n<br>Perpetual contracts allow traders to speculate on cryptocurrency price movements without owning the underlying asset. Unlike traditional futures contracts, they do not have a fixed expiration date.\n<br>\n<br>This gives traders opportunities to establish long or short positions and manage their market exposure according to their strategies.\n<br>However, leveraged trading carries substantial risks. Market volatility can result in rapid losses, and traders can lose their entire margin.\n<br>\n<br><b>2. Multiple Trading Modes :&gt;<br></b>Aster offers different trading experiences to accommodate various trading preferences.\n<br><b>1. Pro Mode:</b> Designed for experienced traders who prefer an order-book interface,&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; advanced order management, and greater control over their positions.\n<br><b>2. Simple Mode:</b> Designed to provide a more straightforward trading experience with&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;simplified position management.\n<br>These options help make the platform accessible to users with different levels of cryptocurrency trading experience.\n<br>\n<br><b>3. Multi-Chain Compatibility :&gt;<br></b>Blockchain interoperability is an important part of Aster's development strategy.<br>The platform has supported integrations with major blockchain ecosystems, including BNB Chain, Ethereum, Solana, and Arbitrum.\n<br>\n<br>Multi-chain functionality can help users access different liquidity environments and interact with decentralised financial products across blockchain networks.\n<br>\n<br><b>4. Privacy-Focused Trading :&gt;<br></b>Privacy is another important area of Aster's development.\n<br>Traditional blockchain transactions are generally transparent, meaning that trading activity and wallet interactions can often be publicly analysed.\n<br>\n<br>Aster has introduced privacy-oriented trading features designed to protect sensitive information, including order details and trading positions.\n<br>Its Aster Chain infrastructure is intended to expand these capabilities through cryptographic privacy technology.\n<br>\n<br><b>5. Yield and Collateral Products :&gt;<br></b>Aster's ecosystem also incorporates yield-focused financial products.\n<br>These products are designed to provide additional utility to supported digital assets and potentially improve capital efficiency when used within the trading ecosystem.\n<br>\n<br>This combination of trading and yield-related services is one of the features that distinguishes Aster from platforms focused exclusively on cryptocurrency derivatives.\n<br>\n<br><b>Understanding the ASTER Token\n<br></b>ASTER is the native cryptocurrency associated with the Aster ecosystem.\n<br>The token is an important component of the project's economic structure and is intended to support participation in its expanding decentralised finance infrastructure.\n<br>\n<br><b>Its ecosystem utility includes:\n<br>1. Trading benefits:</b> Access to potential trading-related incentives and fee benefits.\n<br><b>2. Staking: </b>Participation in token staking and associated reward mechanisms.\n<br><b>3. Governance:</b> Supporting participation in certain ecosystem decisions as governance&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;functionality develops.\n<br><b>4. Ecosystem incentives:</b> Providing a mechanism for rewarding eligible participants and&nbsp; &nbsp; &nbsp; supporting community growth.\n<br><b>5. Token economics:</b> Buyback and token-burning mechanisms designed to influence the circulating supply.\n<br>The long-term relevance of ASTER will depend on the adoption of the platform, actual demand for its services, and the effectiveness of its token economic model.\n<br>\n<br><b>Aster Chain and the Future of the Ecosystem\n<br></b>An important development in Aster's evolution is the introduction of Aster Chain, its dedicated Layer 1 blockchain.\n<br>Rather than relying exclusively on existing blockchain networks, Aster Chain is designed to provide infrastructure specifically suited to decentralised derivatives trading.\n<br>\n<br>Its development focuses on several important objectives:\n<br><b>.</b>&nbsp; Improving transaction performance.\n<br><b>.</b>&nbsp; Supporting privacy-focused trading.\n<br><b>.</b>&nbsp; Enhancing the overall trading experience.\n<br><b>.</b>&nbsp; Providing dedicated infrastructure for the Aster ecosystem.\n<br><b>.</b>&nbsp; Supporting future applications and developers.\n<br>The introduction of dedicated blockchain infrastructure represents a significant step in Aster's ambition to develop beyond a conventional decentralised exchange.\n<br>It could also create opportunities for additional applications and services to emerge within its ecosystem.\n<br>\n<br><b>Why Is Aster DEX Attracting Attention?\n<br></b>Several factors contribute to the growing interest in Aster.\n<br><b>First,</b> decentralised derivatives trading has become an increasingly competitive segment of the cryptocurrency industry. Traders are looking for platforms that offer efficient execution, strong liquidity, flexible collateral, and advanced trading functionality.\n<br>\n<br><b>Second,</b> Aster combines several DeFi services within a single ecosystem. Instead of focusing exclusively on perpetual futures, it incorporates spot markets, yield-related products, and blockchain infrastructure.\n<br>\n<br><b>Third,</b> the development of ASTER creates an additional economic layer through staking, incentives, and token-related mechanisms.\n<br>\n<br><b>Finally,</b> its emphasis on privacy addresses an important concern within blockchain trading: the visibility of user activity on public networks.\n<br>Together, these factors give Aster an opportunity to compete in the expanding decentralised exchange market.\n<br>\n<br><b>Risks and Challenges\n<br></b>Despite its potential, <a href=\"https://www.asterdex.com/\" class=\"text-primary\">AsterDEX </a>is not without risks.\n<br>Investors and traders should consider several important factors before using the platform or purchasing ASTER.\n<br><b>1. Market volatility:</b> Cryptocurrency markets are highly unpredictable. The ASTER token can experience substantial price fluctuations.\n<br><b>2. Leverage risk:</b> Perpetual futures trading can magnify both profits and losses. High leverage significantly increases liquidation risk.\n<br><b>3. Smart contract security:</b> Like other DeFi platforms, Aster depends on blockchain infrastructure and smart contracts that may contain vulnerabilities.\n<br><b>4. Competition:</b> Aster competes with established decentralised trading platforms, including Hyperliquid and other derivatives-focused exchanges.\n<br><b>5. Regulatory uncertainty:</b> Cryptocurrency regulations differ between countries and may affect the availability of particular products and services.\n<br><b>6. Token supply and demand:</b> Token incentives, circulating supply, unlocks, and market demand can all influence ASTER's long-term value.\n<br>Understanding these risks is essential when evaluating the project's sustainability.\n<br>\n<br><b>The Future Outlook for Aster DEX\n<br></b>The future of Aster will largely depend on its ability to attract and retain users while continuing to improve its technology.\n<br>Several developments could influence its growth:\n<br><b>.&nbsp; </b>Greater adoption of decentralised perpetual futures trading.\n<br><b>.&nbsp; </b>Expansion of Aster Chain and its developer ecosystem.\n<br><b>.&nbsp; </b>Improvements in trading privacy and execution performance.\n<br><b>.&nbsp; </b>Increased liquidity across supported markets.\n<br><b>.&nbsp; </b>Greater real-world utility for the ASTER token.\n<br><b>.&nbsp; </b>Continued development of staking and ecosystem incentives.\n<br>However, technological development alone does not guarantee success. Long-term adoption will depend on whether Aster can provide reliable services, competitive trading conditions, sustainable token economics, and sufficient transparency.\n<br>\n<br><b>Conclusion :&gt;<br></b><a href=\"https://www.asterdex.com/\" class=\"text-primary\">AsterDEX </a>represents an interesting development in the decentralised finance industry. By combining perpetual futures, spot trading, multi-chain functionality, privacy-focused technology, and yield-related products, it aims to deliver a more comprehensive decentralised trading experience.\n<br>\n<br>The introduction of Aster Chain further demonstrates the project's ambition to establish its own infrastructure and expand beyond the traditional decentralised exchange model.\n<br>Meanwhile, ASTER provides an economic foundation for the ecosystem through its utility, staking mechanisms, and token-related incentives.\n<br>\n<br>Although significant opportunities exist, Aster must continue to demonstrate security, transparency, sustainable growth, and meaningful user adoption.\n<br>\n<br>Ultimately, its long-term success will depend not simply on market attention or token performance, but on its ability to become a trusted and widely used participant in the decentralised financial ecosystem.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vEOaDJDmth",
+          "_anchor": "article07-1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
